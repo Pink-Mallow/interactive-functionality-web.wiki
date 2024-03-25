@@ -9,31 +9,34 @@ De eerste schets die ik heb gemaakt is gebaseerd op de Userstory:
 ![IMG_20240322_130258_hdr~2](https://github.com/Einanas/interactive-functionality-web/assets/144671961/8f3a9313-8ef1-401a-870b-8f67c53109dc)
 
 # Bouwen 👩‍💻 
-Ik heb geprobeerd een begin te maken 
+Ik heb geprobeerd een begin te maken:
 
 ```html
 <section>
   <% items.forEach(item => { %>
         <article>
           <div class="top">
-            <img src="https://fdnd-agency.directus.app/assets/<%= item.afbeelding %>" alt="leesboek">
-          </div>
-          <div class="bottom">
-            <p>
-              <%= item.title %>
-            </p>
-            <label>
-              <input type="checkbox" name="boek" id="opslaan">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                <path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 
-                       32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 
-                       32-32s-14.3-32-32-32H256V80z" />
-              </svg>
-            </label>
-          </div>
-        </article>
+          <img src="<%= item.afbeelding %>" alt="leesboek">
+         </div>
+      <div class="bottom">
+        <p><%= item.title %></p> 
+        <!-- <input type="checkbox" name="boek" id="opslaan"> -->
+        <!-- <label for="opslaan">Opslaan</label> -->
+        <label>
+          <input type="checkbox" name="boek" id="opslaan">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+               <path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 
+               32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 
+               32-32s-14.3-32-32-32H256V80z"/></svg>
+        </label>
+      </div>
+    </article>
   <% }) %>
-</section>
-```
+</section>```
 
-Ik heb bij de codereview een aantal tips gekregen die in de [Issues](https://github.com/Einanas/interactive-functionality-web/issues).
+Het probleem waar ik nu tegen aan loop is dat ik de afbeeldingen niet kan zien en alleen de alt attribuut te zien is op de browser als je het live zet op localhost. 
+
+Ook heb ik geprobeerd de plusje na te maken zoals in de schetsen maar de stappen lopen nog niet helemaal soepel. Dus bij codereview heb ik een aantal tips gekregen die in de [Issues](https://github.com/Einanas/interactive-functionality-web/issues).
+
+# Integreren
+De website heeft eindelijk een link:
