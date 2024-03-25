@@ -32,11 +32,10 @@ Ik heb geprobeerd een begin te maken:
       </div>
     </article>
   <% }) %>
-</section>```
+</section>
+```
 
 Het probleem waar ik nu tegen aan loop is dat ik de afbeeldingen niet kan zien en alleen de alt attribuut te zien is op de browser als je het live zet op localhost. 
 
 Ook heb ik geprobeerd de plusje na te maken zoals in de schetsen maar de stappen lopen nog niet helemaal soepel. Dus bij codereview heb ik een aantal tips gekregen die in de [Issues](https://github.com/Einanas/interactive-functionality-web/issues).
 
-# Integreren
-De website heeft eindelijk een link:
