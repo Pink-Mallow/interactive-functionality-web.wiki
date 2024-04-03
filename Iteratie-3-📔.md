@@ -2,7 +2,7 @@
 Aan de hand van deze schetsen met behulp van Krijn kan ik eindelijk werken met EJS, POST en ```form```.
 ### UML schets
 ![IMG_20240403_145641~2](https://github.com/Einanas/interactive-functionality-web/assets/144671961/b8f6294e-cdac-4ada-a694-32f8e8956c73)
-ionality-web/assets/144671961/5d035c72-4ddf-4a2e-b595-6f44a2514468)
+
 ### Post/breakdown schets
 ![IMG_20240403_145641~3](https://github.com/Einanas/interactive-functionality-web/assets/144671961/120295bc-9916-4a13-bbb6-6a47bcd6c675)
 
