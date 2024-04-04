@@ -35,7 +35,15 @@ app.post('/boeken/:id', function(request, response) {
 ```
 Ik moest alleen de link invullen tussen de ' ' , savedItems is voor de Array en (Number(request.params.id)) is voor als ik druk op de opslaan knopje dat het op basis van ID wordt opgeslagen. Zonder de (Number) zou het een String worden maar we willen speciek de nummer hebben van de ID van de boeken.
 
+Maar goed nieuws, het knopje van opslaan werkt eindelijk!!!
+
 # Bouwen
 CSS
 
 # Testen
+Dit is zero state.
+![image](https://github.com/Einanas/interactive-functionality-web/assets/144671961/684cf6c6-95ae-403d-93ba-51d266af9951)
+
+Als je een leesboek wilt opslaan druk je op het plusje en dan zie je een check als indicatie dat het opgeslagen is:
+![image](https://github.com/Einanas/interactive-functionality-web/assets/144671961/09b778c2-a145-449f-8f4f-509e815851ed)
+
