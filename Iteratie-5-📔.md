@@ -1,5 +1,5 @@
 # Bouwen 
-Dit zijn de wijzigingen van vandaag:
+Dit zijn de wijzigingen van vandaag bij CSS:
 
 ```css
 :root {
