@@ -109,27 +109,3 @@ svg:hover{
 }
 ```
 
-Ik ga in stukjes uitleggen wat ik heb gedaan:
-
-1. De boeken:
-```css
-section {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    margin-left: 5em;
-    gap: 1.3456789em;
-    box-shadow: 10px 5px 5px #000;
-    & article{
-    display: inline-block;
-    width:200px;
-    }
-}
-
-article {
-    box-shadow: 3px 3px 10px rgb(0 0 0 / 0.5);
-}
-```
-Ik heb ervoor gezorgd dat er meerdere boeken naast elkaar zitten door display flex.
